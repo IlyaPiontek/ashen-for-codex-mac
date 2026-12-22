@@ -1,0 +1,5 @@
+{
+  "group":"stand_left", "foot":"support_left", "floor":"stage",
+  "exclude":["riser_left","collar_left"], "fault_mm":4, "limit_mm":0.1,
+  "camera":{"lens":89,"from":[-67,-350,19],"to":[-67,-350,19],"aim":[-120,0,9],"endAim":[-120,0,9],"near":3,"far":30000}
+}

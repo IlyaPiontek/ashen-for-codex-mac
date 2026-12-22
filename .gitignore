@@ -1,0 +1,25 @@
+.DS_Store
+__pycache__/
+*.pyc
+.build/
+Renders/
+Archive/
+Films/*/Releases/
+Films/*/History/
+Films/*/Reference/
+Films/*/Results-*/
+Films/*/Extras/
+*.mp4
+*.zip
+
+# Local 3D runtimes and review dependencies
+/.ashen-tools/
+/Engine/Viewport/node_modules/
+
+# Private actors, image evidence and local registrations
+/.ashen-private/
+*.humanoit
+Films/Human Studio/Assets/
+Films/Human Studio/Production/private/
+.venv/
+!Examples/Gyroscope.mp4

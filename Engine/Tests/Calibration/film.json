@@ -1,0 +1,36 @@
+{
+  "title": "Human Studio",
+  "backend": "studio",
+  "studio": "Scene/stage.json",
+  "fps": 24,
+  "frames": 240,
+  "cuts": [
+    0
+  ],
+  "proofs": [
+    0,
+    36,
+    71,
+    94,
+    119,
+    144,
+    167,
+    202,
+    239
+  ],
+  "seed": 49172,
+  "shutter": 0.43,
+  "color": "AgX",
+  "preview": {
+    "width": 960,
+    "samples": 8
+  },
+  "master": {
+    "width": 1920,
+    "samples": 32
+  },
+  "uhd": {
+    "width": 3840,
+    "samples": 64
+  }
+}

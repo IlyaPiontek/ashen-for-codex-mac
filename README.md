@@ -1,51 +1,42 @@
-# Ashen Engine
+# ASHEN for Apple Silicon
 
-**What would you like the audience to see?** Describe a shot in your own language. You can start with your own idea or try a film below.
+[![ASTRA in the workshop](Examples/ASTRA.jpg)](https://github.com/IlyaPiontek/ashen-engine/releases/download/v1.1-mac/ASTRA.mp4)
 
-Give a trusted assistant on your Windows PC the repository link and your idea. With your permission it can read this page and [ONBOARDING.md](ONBOARDING.md) and help you get the named downloads. Already have the files or a project? Open that folder instead.
+[Download ASTRA · 30 seconds](https://github.com/IlyaPiontek/ashen-engine/releases/download/v1.1-mac/ASTRA.mp4)  ·  [Download Gyroscope · 4 seconds](https://github.com/IlyaPiontek/ashen-engine/releases/download/v1.1-mac/Gyroscope.mp4)
 
-Your assistant needs to open files, run commands and see pictures on this PC. It should explain each wait and ask before downloads, installation, graphics checks or a full film. You can pause at any time.
+This Mac fork of [Nick’s Ashen Engine](https://github.com/nkieswetter/ashen-engine) includes the native renderer, editable scenes, procedural models, texture atlases and two finished silent films. ASTRA’s video stream is preserved from Opening 03. The reference soundtrack is omitted.
 
-## Two ways to begin
+## First render
 
-**Through the arch** · Fly over a stone bridge into a city on fire. Eight seconds in Full HD. Uses [Ashen-Core-0.1.0rc6.zip](https://github.com/nkieswetter/ashen-engine/releases/download/v0.1.0rc6/Ashen-Core-0.1.0rc6.zip) and [Ashen-Bridge-0.1.0rc6.zip](https://github.com/nkieswetter/ashen-engine/releases/download/v0.1.0rc6/Ashen-Bridge-0.1.0rc6.zip).
+Use a native Apple Silicon terminal in a signed-in Mac desktop session. Tested with Apple M5, Xcode Command Line Tools, system Python 3.9.6 and Homebrew FFmpeg with VideoToolbox. Install missing tools with `xcode-select --install` and `brew install ffmpeg` as needed.
 
-> Help me make the original Bridge flight. Show me the full-size picture under the arch, then ask before making the film. Let me watch it on its own before I decide what to change.
+```sh
+git clone https://github.com/IlyaPiontek/ashen-engine.git
+cd ashen-engine
+./setup-mac.sh
+./ashen proof ASTRA 330
+./ashen preview ASTRA --start 330 --end 390
+```
 
-**A quicker sunset** · Glide towards a copper ring over the water. Five seconds with [Ashen-Core-0.1.0rc6.zip](https://github.com/nkieswetter/ashen-engine/releases/download/v0.1.0rc6/Ashen-Core-0.1.0rc6.zip) alone.
+Setup installs pinned Python wheels into .venv and checks the GPU and encoder. Rendering works offline after setup. Run trusted scenes only. The renderer compiles and executes local C++.
 
-> Help me make the copper sunset film. Show me the first picture and ask before making the whole film. Keep every take and let me direct the changes.
+For the full 12-shot opening run `./ashen render ASTRA`. Look in `Films/ASTRA/Renders` for timestamped output, settings, report.json and Breakdown.md. To build the starter film instead, run
 
-## Watching and coming back tomorrow
+```sh
+./ashen new Gyroscope --seconds 4 --fps 24
+./ashen render Gyroscope
+```
 
-**Play my film** opens the original. For Bridge, your assistant may also offer a smaller Full HD MP4 without installing anything. If you ask for that copy, try it first.
+## Inside the fork
 
-Tomorrow, open your saved film in a compatible desktop player. Chrome or Edge can also open the original WebM. If playback pauses, try another local player. Keep the whole project and tell your assistant which take to continue.
+- [ASTRA](Films/ASTRA/Scene) includes the workshop, coachwork, wheels, cabin, driver animation and camera cuts. [Artwork](Films/ASTRA/Assets) includes the instrument graphics generator, plate and material maps.
+- [Gyroscope](Templates/Starter/Scene/scene.h) shows nested transforms, brass rings and studio lighting. The [shared atlas](Engine/Materials/atlas.png) supplies default materials.
+- [Renderer guide](Engine/README.md) covers scene authoring, camera controls and quality settings. C++17 builds geometry. GLSL shades it through Apple’s Metal-backed OpenGL driver. Python coordinates FFmpeg H.264 VideoToolbox output with software fallback disabled.
+- Version 1.1 enables the native build cache for ordinary scenes. It hashes preprocessed source, compiler version, platform and flags. Repeat builds verify the cached library and load fresh scene state. Per-job reports include native_build.cache_hit and timing. Delete a film’s .build folder to clear its cache while idle.
+- [Production options](docs/3d-production.md) and [two-Mac rendering](docs/team.md) are optional. Supply your own pairing certificates. For synthetic actor tests install Node and run `npm ci --prefix Engine/Viewport` followed by `./ashen human test`. No private actors are included.
 
-## For your assistant
+## Verification and credits
 
-Read both guides with permission. A repository link is a valid start. Follow the visitor’s idea in their language. If undecided with both kits, recommend the flight and offer the quicker sunset. Wait for their choice. Keep diagnostics private. Show a full-quality picture, then the approved film alone. Wait for their reaction.
+Run `.venv/bin/python3 -B -m unittest discover -s Engine/Tests -p '*_test.py'` and `.venv/bin/python3 -B Engine/Tests/surface_options.py` after setup. See [example timing](Examples/Breakdown.md).
 
-If you can’t work on or inspect this PC, explain why. Give one short handoff in their language, starting with their exact idea and repository address or folder. Ask them to open it in a trusted local assistant. Permissions start again there.
-
-> Help me make this shot on my PC. Read both guides, check the files and ask before downloading, installing, using graphics or making the whole film. Keep every take.
-
-## Windows · 0.1.0rc6
-
-Use the named assets in [Releases](https://github.com/nkieswetter/ashen-engine/releases/tag/v0.1.0rc6). Have the assistant check the sizes below and compare each ZIP’s SHA-256 with the [owner’s independent fingerprints](https://ashenengine.com/help/ashen-rc6.sha256) and any separate pins before extraction. Stop and [get help](https://ashenengine.com/help/) if anything is missing or different. The named ZIPs include editable source. GitHub’s source archives and Code → Download ZIP cannot start a film.
-
-Core is 2,677,544 bytes. Bridge is 72,111,117 bytes. Allow 1 GB for Core or 5 GB for both and two flights. Use Windows x64, compatible graphics and a supported 64-bit Python 3.14. Built-in graphics can work. Your assistant can check for you.
-
-If Python is missing or unsuitable, ask your assistant to check whether it can already use PowerShell 7 on this PC for setup. If it can’t, pause and [get help](https://ashenengine.com/help/). You can still plan your film.
-
-Ashen needs no account. Downloads and some trust checks need internet. Once prepared, you can edit, make and play films locally offline. Check your assistant’s own connection, privacy, sharing and costs.
-
-## What you can use
-
-See LICENSE.txt, NOTICE, NOTICES.md, CC-BY-4.0.txt and WHAT_CAN_I_DO.md in each download. Apache-2.0 covers eligible original software and guide text as listed. CC BY 4.0 covers the named pictures and textures. The USGS terrain and separately installed dependencies have their own terms. Keep the appropriate notices and attribution with anything you share.
-
-Copyright 2026 Nick
-
-Ashen Engine was created and directed by Nick, with AI-assisted development.
-
-[Help](https://ashenengine.com/help/) · [Contact](mailto:support@ashenengine.com)
+Ashen Engine was created and directed by Nick, with AI-assisted development. Copyright 2026 Nick. This fork adapts the engine, setup, examples and tests for Mac. See the [original Windows guide](Upstream/README.md), [upstream notice](Upstream/NOTICE) and [licensing scope](Upstream/NOTICES.md). The upstream notices describe the named upstream materials. No additional license is granted here for the Mac film assets.

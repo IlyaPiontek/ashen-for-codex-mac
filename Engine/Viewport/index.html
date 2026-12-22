@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ASHEN · Shot review</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:4vw;max-width:2050px;background:#101315;color:#e5e9ec;font:15px system-ui}
+header,.bar,nav,footer{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header{margin-bottom:4vh}strong{font-size:19px;letter-spacing:.18em}header span{color:#edb272}
+nav{margin-left:auto}button,select{font:inherit;color:inherit;background:#22282c;border:1px solid #3c444b;border-radius:6px;padding:8px 14px;cursor:pointer}
+button:hover,select:hover{border-color:#edb272}button:disabled{opacity:.5}main{display:grid;grid-template-columns:1fr 1fr;gap:1.6vw}
+figure{min-width:0;margin:0}figcaption,output{font:13px ui-monospace,monospace;letter-spacing:.05em}
+figcaption{margin-bottom:12px;color:#b3bfc9;display:flex;align-items:center;justify-content:space-between;height:36px}
+canvas,img,video{background:#1b2228;border-radius:5px;width:100%;aspect-ratio:16/9;display:block}
+video{max-height:70vh}input{flex:1;accent-color:#edb272;min-width:160px}.bar{margin-top:22px}footer{margin-top:20px;color:#9aa8b2;font-size:13px;line-height:1.6}
+[hidden]{display:none!important}@media(max-width:850px){main{grid-template-columns:1fr}nav{margin:0}header{margin-bottom:16px}}
+</style>
+<script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/"}}</script>
+<header><strong>ASHEN</strong><span id="id"></span><nav><button id="reset">Shot camera</button><button id="toggle">Play motion</button></nav></header>
+<main id="stage"><figure><figcaption>GLB · ORBIT <span id="mode"></span></figcaption><canvas></canvas></figure>
+<figure><figcaption>BLENDER · REFERENCE <select id="revision" aria-label="Reference revision"></select></figcaption><img alt="Reference frame" id="ref"></figure></main>
+<video hidden controls playsinline id="movie"></video>
+<div class="bar" id="bar"><button id="prev" aria-label="Previous frame">−</button><input id="frame" type="range" min="1" value="1" aria-label="Shot frame"><button id="next" aria-label="Next frame">+</button><output></output></div>
+<footer id="notes">Loading local shot…</footer>
+<script type="module" src="/view.js"></script></html>

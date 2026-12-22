@@ -1,0 +1,25 @@
+{
+  "title": "Stroke",
+  "fps": 24,
+  "frames": 96,
+  "cuts": [
+    0
+  ],
+  "backend": "studio",
+  "studio": "Scene/assembly.json",
+  "seed": 173,
+  "color": "AgX",
+  "shutter": 0.43,
+  "preview": {
+    "width": 960,
+    "samples": 8
+  },
+  "master": {
+    "width": 1920,
+    "samples": 32
+  },
+  "uhd": {
+    "width": 3840,
+    "samples": 64
+  }
+}

@@ -1,0 +1,890 @@
+{
+  "version": 1,
+  "shot": "test-calibration",
+  "units": "mm",
+  "axes": "Z up, right handed",
+  "brief": {
+    "intent": "A quiet entrance, a pause and the beginning of a smile. One uninterrupted move towards the eyes.",
+    "references": [],
+    "protected": [
+      "Identity, fitted wardrobe, planted shoes and continuous framing",
+      "Frame 0 maps to Studio 1"
+    ],
+    "allowed": "Adjust camera, set lighting and actor-specific performance after comparison."
+  },
+  "policy": {
+    "version": 1,
+    "criteria": "Eyes sharp, coherent lashes and hair, natural foot roll, contact and jacket. Check lip sync only with authorised audio.",
+    "passes": 3,
+    "events": [
+      1,
+      37,
+      72,
+      95,
+      120,
+      145,
+      168,
+      203,
+      240
+    ],
+    "bursts": [
+      20,
+      39,
+      68,
+      95,
+      141,
+      144,
+      147,
+      171,
+      192,
+      209
+    ],
+    "cross_quality_limit": 25,
+    "holds": [],
+    "transitions": [],
+    "exposure": 5,
+    "motionFloor": 3,
+    "deltaRatio": 2.6
+  },
+  "parts": [
+    {
+      "id": "deck",
+      "at": [
+        0,
+        0,
+        -40
+      ],
+      "size": [
+        17500,
+        17900,
+        80
+      ],
+      "bevel": 0.5,
+      "material": "deck"
+    },
+    {
+      "id": "dark_wall",
+      "at": [
+        0,
+        2410,
+        1900
+      ],
+      "size": [
+        14000,
+        240,
+        5000
+      ],
+      "bevel": 4,
+      "material": "steelshade"
+    },
+    {
+      "id": "brushed_0",
+      "at": [
+        -4560,
+        2080,
+        2050
+      ],
+      "size": [
+        747,
+        80,
+        4220
+      ],
+      "bevel": 6,
+      "material": "alloy"
+    },
+    {
+      "id": "reveal_0",
+      "at": [
+        -4912,
+        2028,
+        2040
+      ],
+      "size": [
+        12,
+        16,
+        4170
+      ],
+      "bevel": 2,
+      "material": "alloy"
+    },
+    {
+      "id": "brushed_1",
+      "at": [
+        -3800,
+        2080,
+        2050
+      ],
+      "size": [
+        747,
+        80,
+        4220
+      ],
+      "bevel": 6,
+      "material": "steelshade"
+    },
+    {
+      "id": "reveal_1",
+      "at": [
+        -4152,
+        2028,
+        2040
+      ],
+      "size": [
+        12,
+        16,
+        4170
+      ],
+      "bevel": 2,
+      "material": "alloy"
+    },
+    {
+      "id": "brushed_2",
+      "at": [
+        -3040,
+        2080,
+        2050
+      ],
+      "size": [
+        747,
+        80,
+        4220
+      ],
+      "bevel": 6,
+      "material": "steel"
+    },
+    {
+      "id": "reveal_2",
+      "at": [
+        -3392,
+        2028,
+        2040
+      ],
+      "size": [
+        12,
+        16,
+        4170
+      ],
+      "bevel": 2,
+      "material": "alloy"
+    },
+    {
+      "id": "brushed_3",
+      "at": [
+        -2280,
+        2080,
+        2050
+      ],
+      "size": [
+        747,
+        80,
+        4220
+      ],
+      "bevel": 6,
+      "material": "alloy"
+    },
+    {
+      "id": "reveal_3",
+      "at": [
+        -2632,
+        2028,
+        2040
+      ],
+      "size": [
+        12,
+        16,
+        4170
+      ],
+      "bevel": 2,
+      "material": "alloy"
+    },
+    {
+      "id": "brushed_4",
+      "at": [
+        -1520,
+        2080,
+        2050
+      ],
+      "size": [
+        747,
+        80,
+        4220
+      ],
+      "bevel": 6,
+      "material": "steelshade"
+    },
+    {
+      "id": "reveal_4",
+      "at": [
+        -1872,
+        2028,
+        2040
+      ],
+      "size": [
+        12,
+        16,
+        4170
+      ],
+      "bevel": 2,
+      "material": "alloy"
+    },
+    {
+      "id": "brushed_5",
+      "at": [
+        -760,
+        2080,
+        2050
+      ],
+      "size": [
+        747,
+        80,
+        4220
+      ],
+      "bevel": 6,
+      "material": "steel"
+    },
+    {
+      "id": "reveal_5",
+      "at": [
+        -1112,
+        2028,
+        2040
+      ],
+      "size": [
+        12,
+        16,
+        4170
+      ],
+      "bevel": 2,
+      "material": "alloy"
+    },
+    {
+      "id": "brushed_6",
+      "at": [
+        0,
+        2080,
+        2050
+      ],
+      "size": [
+        747,
+        80,
+        4220
+      ],
+      "bevel": 6,
+      "material": "alloy"
+    },
+    {
+      "id": "reveal_6",
+      "at": [
+        -352,
+        2028,
+        2040
+      ],
+      "size": [
+        12,
+        16,
+        4170
+      ],
+      "bevel": 2,
+      "material": "alloy"
+    },
+    {
+      "id": "brushed_7",
+      "at": [
+        760,
+        2080,
+        2050
+      ],
+      "size": [
+        747,
+        80,
+        4220
+      ],
+      "bevel": 6,
+      "material": "steelshade"
+    },
+    {
+      "id": "reveal_7",
+      "at": [
+        408,
+        2028,
+        2040
+      ],
+      "size": [
+        12,
+        16,
+        4170
+      ],
+      "bevel": 2,
+      "material": "alloy"
+    },
+    {
+      "id": "brushed_8",
+      "at": [
+        1520,
+        2080,
+        2050
+      ],
+      "size": [
+        747,
+        80,
+        4220
+      ],
+      "bevel": 6,
+      "material": "steel"
+    },
+    {
+      "id": "reveal_8",
+      "at": [
+        1168,
+        2028,
+        2040
+      ],
+      "size": [
+        12,
+        16,
+        4170
+      ],
+      "bevel": 2,
+      "material": "alloy"
+    },
+    {
+      "id": "brushed_9",
+      "at": [
+        2280,
+        2080,
+        2050
+      ],
+      "size": [
+        747,
+        80,
+        4220
+      ],
+      "bevel": 6,
+      "material": "alloy"
+    },
+    {
+      "id": "reveal_9",
+      "at": [
+        1928,
+        2028,
+        2040
+      ],
+      "size": [
+        12,
+        16,
+        4170
+      ],
+      "bevel": 2,
+      "material": "alloy"
+    },
+    {
+      "id": "brushed_10",
+      "at": [
+        3040,
+        2080,
+        2050
+      ],
+      "size": [
+        747,
+        80,
+        4220
+      ],
+      "bevel": 6,
+      "material": "steelshade"
+    },
+    {
+      "id": "reveal_10",
+      "at": [
+        2688,
+        2028,
+        2040
+      ],
+      "size": [
+        12,
+        16,
+        4170
+      ],
+      "bevel": 2,
+      "material": "alloy"
+    },
+    {
+      "id": "brushed_11",
+      "at": [
+        3800,
+        2080,
+        2050
+      ],
+      "size": [
+        747,
+        80,
+        4220
+      ],
+      "bevel": 6,
+      "material": "steel"
+    },
+    {
+      "id": "reveal_11",
+      "at": [
+        3448,
+        2028,
+        2040
+      ],
+      "size": [
+        12,
+        16,
+        4170
+      ],
+      "bevel": 2,
+      "material": "alloy"
+    },
+    {
+      "id": "brushed_12",
+      "at": [
+        4560,
+        2080,
+        2050
+      ],
+      "size": [
+        747,
+        80,
+        4220
+      ],
+      "bevel": 6,
+      "material": "alloy"
+    },
+    {
+      "id": "reveal_12",
+      "at": [
+        4208,
+        2028,
+        2040
+      ],
+      "size": [
+        12,
+        16,
+        4170
+      ],
+      "bevel": 2,
+      "material": "alloy"
+    },
+    {
+      "id": "riser0",
+      "material": "pipe",
+      "at": [
+        -2350,
+        1860,
+        2000
+      ],
+      "axis": "Z",
+      "length": 4100,
+      "r": 59,
+      "inner": 0,
+      "bevel": 2,
+      "segments": 72
+    },
+    {
+      "id": "band0_0",
+      "material": "alloy",
+      "at": [
+        -2350,
+        1860,
+        580
+      ],
+      "axis": "Z",
+      "length": 52,
+      "r": 76,
+      "inner": 59.4,
+      "bevel": 3,
+      "segments": 72
+    },
+    {
+      "id": "band0_1",
+      "material": "alloy",
+      "at": [
+        -2350,
+        1860,
+        2180
+      ],
+      "axis": "Z",
+      "length": 52,
+      "r": 76,
+      "inner": 59.4,
+      "bevel": 3,
+      "segments": 72
+    },
+    {
+      "id": "band0_2",
+      "material": "alloy",
+      "at": [
+        -2350,
+        1860,
+        3010
+      ],
+      "axis": "Z",
+      "length": 52,
+      "r": 76,
+      "inner": 59.4,
+      "bevel": 3,
+      "segments": 72
+    },
+    {
+      "id": "riser1",
+      "material": "pipe",
+      "at": [
+        -2120,
+        1860,
+        2000
+      ],
+      "axis": "Z",
+      "length": 4100,
+      "r": 59,
+      "inner": 0,
+      "bevel": 2,
+      "segments": 72
+    },
+    {
+      "id": "band1_0",
+      "material": "alloy",
+      "at": [
+        -2120,
+        1860,
+        580
+      ],
+      "axis": "Z",
+      "length": 52,
+      "r": 76,
+      "inner": 59.4,
+      "bevel": 3,
+      "segments": 72
+    },
+    {
+      "id": "band1_1",
+      "material": "alloy",
+      "at": [
+        -2120,
+        1860,
+        2180
+      ],
+      "axis": "Z",
+      "length": 52,
+      "r": 76,
+      "inner": 59.4,
+      "bevel": 3,
+      "segments": 72
+    },
+    {
+      "id": "band1_2",
+      "material": "alloy",
+      "at": [
+        -2120,
+        1860,
+        3010
+      ],
+      "axis": "Z",
+      "length": 52,
+      "r": 76,
+      "inner": 59.4,
+      "bevel": 3,
+      "segments": 72
+    },
+    {
+      "id": "riser2",
+      "material": "pipe",
+      "at": [
+        1590,
+        1860,
+        2000
+      ],
+      "axis": "Z",
+      "length": 4100,
+      "r": 59,
+      "inner": 0,
+      "bevel": 2,
+      "segments": 72
+    },
+    {
+      "id": "band2_0",
+      "material": "alloy",
+      "at": [
+        1590,
+        1860,
+        580
+      ],
+      "axis": "Z",
+      "length": 52,
+      "r": 76,
+      "inner": 59.4,
+      "bevel": 3,
+      "segments": 72
+    },
+    {
+      "id": "band2_1",
+      "material": "alloy",
+      "at": [
+        1590,
+        1860,
+        2180
+      ],
+      "axis": "Z",
+      "length": 52,
+      "r": 76,
+      "inner": 59.4,
+      "bevel": 3,
+      "segments": 72
+    },
+    {
+      "id": "band2_2",
+      "material": "alloy",
+      "at": [
+        1590,
+        1860,
+        3010
+      ],
+      "axis": "Z",
+      "length": 52,
+      "r": 76,
+      "inner": 59.4,
+      "bevel": 3,
+      "segments": 72
+    },
+    {
+      "id": "riser3",
+      "material": "pipe",
+      "at": [
+        3120,
+        1860,
+        2000
+      ],
+      "axis": "Z",
+      "length": 4100,
+      "r": 59,
+      "inner": 0,
+      "bevel": 2,
+      "segments": 72
+    },
+    {
+      "id": "band3_0",
+      "material": "alloy",
+      "at": [
+        3120,
+        1860,
+        580
+      ],
+      "axis": "Z",
+      "length": 52,
+      "r": 76,
+      "inner": 59.4,
+      "bevel": 3,
+      "segments": 72
+    },
+    {
+      "id": "band3_1",
+      "material": "alloy",
+      "at": [
+        3120,
+        1860,
+        2180
+      ],
+      "axis": "Z",
+      "length": 52,
+      "r": 76,
+      "inner": 59.4,
+      "bevel": 3,
+      "segments": 72
+    },
+    {
+      "id": "band3_2",
+      "material": "alloy",
+      "at": [
+        3120,
+        1860,
+        3010
+      ],
+      "axis": "Z",
+      "length": 52,
+      "r": 76,
+      "inner": 59.4,
+      "bevel": 3,
+      "segments": 72
+    }
+  ],
+  "imports": [],
+  "actors": [],
+  "materials": {
+    "deck": [
+      [
+        0.082,
+        0.088,
+        0.09
+      ],
+      0.19,
+      0.47
+    ],
+    "alloy": [
+      [
+        0.21,
+        0.241,
+        0.26
+      ],
+      0.8,
+      0.34,
+      1
+    ],
+    "steelshade": [
+      [
+        0.092,
+        0.1,
+        0.111
+      ],
+      0.72,
+      0.52,
+      0.67
+    ],
+    "steel": [
+      [
+        0.163,
+        0.185,
+        0.21
+      ],
+      0.82,
+      0.43,
+      1
+    ],
+    "pipe": [
+      [
+        0.09,
+        0.102,
+        0.117
+      ],
+      0.69,
+      0.29,
+      0.69
+    ]
+  },
+  "motion": [],
+  "offsets": {},
+  "editable": {},
+  "constraints": {
+    "stationary": [
+      "deck",
+      "dark_wall"
+    ]
+  },
+  "camera": {
+    "from": [
+      -640,
+      -5920,
+      1250
+    ],
+    "to": [
+      60,
+      -1280,
+      1610
+    ],
+    "aim": [
+      0,
+      1350,
+      890
+    ],
+    "endAim": [
+      0,
+      -94,
+      1560
+    ],
+    "lens": 62,
+    "near": 45,
+    "far": 22000
+  },
+  "lights": [
+    [
+      "north",
+      [
+        -2310,
+        -1490,
+        3220
+      ],
+      [
+        0,
+        30,
+        1370
+      ],
+      2410,
+      3120,
+      365,
+      [
+        1,
+        0.91,
+        0.799
+      ]
+    ],
+    [
+      "edge",
+      [
+        1330,
+        1180,
+        2560
+      ],
+      [
+        0,
+        0,
+        1550
+      ],
+      630,
+      2330,
+      202,
+      [
+        0.78,
+        0.874,
+        1
+      ]
+    ],
+    [
+      "skylight",
+      [
+        560,
+        -3150,
+        2000
+      ],
+      [
+        0,
+        650,
+        1510
+      ],
+      1620,
+      1120,
+      82,
+      [
+        0.84,
+        0.93,
+        1
+      ]
+    ],
+    [
+      "graze",
+      [
+        -3080,
+        1360,
+        1600
+      ],
+      [
+        -250,
+        2060,
+        1460
+      ],
+      260,
+      2840,
+      86,
+      [
+        0.81,
+        0.89,
+        1
+      ]
+    ]
+  ],
+  "cards": [],
+  "world": [
+    0.057,
+    0.068,
+    0.084
+  ]
+}

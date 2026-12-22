@@ -1,0 +1,9 @@
+{
+  "title": "Starter",
+  "fps": 30,
+  "frames": 300,
+  "cuts": [0],
+  "floor_shots": [],
+  "proofs": [0, 150, 299],
+  "master": {"width": 1920, "scale": 2, "samples": 8}
+}

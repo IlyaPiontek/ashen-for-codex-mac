@@ -1,0 +1,33 @@
+{
+  "engine": "1.0-mac",
+  "renderer": "Apple M5",
+  "driver": "4.1 Metal - 91.7",
+  "size": [
+    1920,
+    1080
+  ],
+  "scale": 2,
+  "samples": 8,
+  "fps": 24,
+  "mode": 0,
+  "frames": {
+    "start": 0,
+    "end_exclusive": 96
+  },
+  "action": "render",
+  "encoder": "h264_videotoolbox",
+  "software_fallback": false,
+  "audio": "silent",
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "duration": "4.000000",
+      "nb_frames": "96"
+    }
+  ],
+  "render_and_encode_seconds": 23.15,
+  "total_seconds": 25.16
+}
